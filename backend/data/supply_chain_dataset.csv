@@ -1,0 +1,13 @@
+Shipment_ID,Origin,Destination,Status,Delay_Risk_Score,Carrier_ID,ETA
+SHP-1001,"New York, NY","Chicago, IL",In Transit,0.45,CAR-001,2026-07-30T14:15:01.865795
+SHP-1002,"Chicago, IL","Denver, CO",Delayed,0.85,CAR-003,2026-07-31T04:15:01.865795
+SHP-1003,"Los Angeles, CA","Seattle, WA",Out for Delivery,0.15,CAR-002,2026-07-30T06:15:01.865795
+SHP-1004,"Dallas, TX","Atlanta, GA",In Transit,0.3,CAR-004,2026-07-30T16:15:01.865795
+SHP-1005,"Newark, NJ","Miami, FL",At Hub,0.65,CAR-005,2026-07-31T00:15:01.865795
+SHP-1006,"Chicago, IL","New York, NY",In Transit,0.2,CAR-001,2026-07-30T10:15:01.865795
+SHP-1007,"Seattle, WA","Los Angeles, CA",Delivered,0.05,CAR-002,2026-07-30T00:15:01.865795
+SHP-1008,"Denver, CO","Dallas, TX",Delayed,0.9,CAR-003,2026-07-31T08:15:01.865795
+SHP-1009,"Atlanta, GA","Newark, NJ",In Transit,0.35,CAR-004,2026-07-30T12:15:01.865795
+SHP-1010,"Miami, FL","Chicago, IL",Out for Delivery,0.1,CAR-005,2026-07-30T04:15:01.865795
+SHP-1011,"New York, NY","Dallas, TX",In Transit,0.5,CAR-001,2026-07-30T20:15:01.865795
+SHP-1012,"Los Angeles, CA","Denver, CO",At Hub,0.4,CAR-002,2026-07-30T17:15:01.865795
